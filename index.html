@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Controle de Servo Motor</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Controle de Servo Motor</h1>
+    
+    <div class="connection-box">
+      <button id="btnConnect" class="btn-connect">Conectar Arduino</button>
+      <span id="statusText" class="status-offline">Desconectado</span>
+    </div>
+
+    <div class="control-card">
+      <div class="card-header">
+        <span class="card-title">Servo Motor + LED</span>
+        <div id="ledIndicator" class="led-indicator"></div>
+      </div>
+      <div class="button-group">
+        <button id="btnOn" class="btn-action btn-on" disabled>Ativar (180°)</button>
+        <button id="btnOff" class="btn-action btn-off" disabled>Recuar (0°)</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

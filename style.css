@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  body {
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+  }
+  
+  .container {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+  }
+  
+  h1 {
+    font-size: 1.4rem;
+    color: #2c3e50;
+    margin-bottom: 20px;
+  }
+  
+  .connection-box {
+    margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+  
+  .btn-connect {
+    background-color: #27ae60;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.2s;
+  }
+  
+  .btn-connect:hover {
+    background-color: #219653;
+  }
+  
+  .status-offline {
+    font-size: 0.85rem;
+    color: #e74c3c;
+    font-weight: bold;
+  }
+  
+  .status-online {
+    font-size: 0.85rem;
+    color: #27ae60;
+    font-weight: bold;
+  }
+  
+  .control-card {
+    background: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .card-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  
+  .card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #34495e;
+  }
+  
+  .led-indicator {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background-color: #bdc3c7;
+    box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s, box-shadow 0.3s;
+  }
+  
+  .led-indicator.active {
+    background-color: #e74c3c;
+    box-shadow: 0 0 10px #e74c3c, inset 0 0 4px rgba(0, 0, 0, 0.2);
+  }
+  
+  .button-group {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+  }
+  
+  .btn-action {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .btn-on {
+    background-color: #2980b9;
+    color: #ffffff;
+  }
+  
+  .btn-off {
+    background-color: #7f8c8d;
+    color: #ffffff;
+  }
+  
+  .btn-action:disabled,
+  .btn-connect:disabled {
+    background-color: #e0e0e0;
+    cursor: not-allowed;
+    color: #a1a1a1;
+  }
